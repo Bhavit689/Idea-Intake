@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "status_histories",
+  "info": {
+    "singularName": "status-history",
+    "pluralName": "status-histories",
+    "displayName": "statusHistory"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "fromStatus": {
+      "type": "string"
+    },
+    "toStatus": {
+      "type": "string"
+    },
+    "changedAt": {
+      "type": "datetime"
+    },
+    "idea": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::idea.idea",
+      "inversedBy": "status_histories"
+    },
+    "changedByUserName": {
+      "type": "string"
+    },
+    "changedByEmail": {
+      "type": "string"
+    }
+  }
+}

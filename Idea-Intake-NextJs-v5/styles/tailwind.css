@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #3b82f6;             /* Blue */
+  --color-success: #16a34a;             /* Green */
+  --color-warning: #f59e0b;             /* Amber */
+  --color-error: #dc2626;               /* Red */
+  --color-secondary: #9b59b6;           /* Purple */
+
+  --color-background: #f9fafb;          /* Light background */
+  --color-foreground: #111827;          /* Dark text */
+  --color-muted-foreground: #6b7280;    /* Muted text */
+  --color-border: #e5e7eb;              /* Light gray border */
+  --color-input: #ffffff;               /* Input background */
+  --color-ring: #cbd5e1;                /* Focus ring */
+  --color-card: #ffffff;                /* Card background */
+  --color-popover: #ffffff;
+  --color-popover-foreground: #111827;
+}
+
+/* Dark mode optional — adjust colors if needed */
+.dark {
+  --color-background: #1f2937;
+  --color-foreground: #f9fafb;
+  --color-muted-foreground: #9ca3af;
+  --color-border: #374151;
+  --color-input: #111827;
+  --color-ring: #4b5563;
+  --color-card: #1f2937;
+  --color-popover: #374151;
+  --color-popover-foreground: #f3f4f6;
+}
+
+/* Base typography overrides */
+body {
+  @apply bg-background text-foreground font-sans text-sm leading-relaxed;
+}
+
+/* Tailwind UI refinements */
+.bg-card {
+  background-color: var(--color-card);
+}
+
+.border-border {
+  border-color: var(--color-border);
+}
+
+.text-foreground {
+  color: var(--color-foreground);
+}
+
+.text-muted-foreground {
+  color: var(--color-muted-foreground);
+}
+
+.shadow-subtle {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.shadow-elevated {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Optional: tighter spacing in Microsoft Teams */
+.p-6 {
+  padding: 1rem !important;
+}
+.rounded-lg {
+  border-radius: 0.75rem !important;
+}
+.bg-primary       { background-color: var(--color-primary); }
+.text-primary     { color: var(--color-primary); }
+.border-primary   { border-color: var(--color-primary); }
+
+.bg-warning       { background-color: var(--color-warning); }
+.text-warning     { color: var(--color-warning); }
+.border-warning   { border-color: var(--color-warning); }
+
+.bg-success       { background-color: var(--color-success); }
+.text-success     { color: var(--color-success); }
+.border-success   { border-color: var(--color-success); }
+
+.bg-error         { background-color: var(--color-error); }
+.text-error       { color: var(--color-error); }
+.border-error     { border-color: var(--color-error); }
+
+.bg-secondary     { background-color: var(--color-secondary); }
+.text-secondary   { color: var(--color-secondary); }
+.border-secondary { border-color: var(--color-secondary); }
+
+.bg-muted-foreground       { background-color: var(--color-muted-foreground); }
+.text-muted-foreground     { color: var(--color-muted-foreground); }
+.border-muted-foreground   { border-color: var(--color-muted-foreground); }

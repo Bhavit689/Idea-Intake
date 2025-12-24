@@ -1,0 +1,71 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ideas",
+  "info": {
+    "singularName": "idea",
+    "pluralName": "ideas",
+    "displayName": "Idea"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "startTime": {
+      "type": "datetime"
+    },
+    "completeTime": {
+      "type": "datetime"
+    },
+    "title": {
+      "type": "string"
+    },
+    "businessArea": {
+      "type": "text"
+    },
+    "serviceLine": {
+      "type": "text"
+    },
+    "sponsor": {
+      "type": "boolean"
+    },
+    "partnerNames": {
+      "type": "text"
+    },
+    "summary": {
+      "type": "text"
+    },
+    "problem": {
+      "type": "text"
+    },
+    "solution": {
+      "type": "text"
+    },
+    "valueProp": {
+      "type": "text"
+    },
+    "knowledgeBase": {
+      "type": "media",
+      "multiple": false,
+      "required": false
+    },
+    "priority": {
+      "type": "string"
+    },
+    "oneSentenceSummary": {
+      "type": "string"
+    },
+    "problemStatement": {
+      "type": "string"
+    },
+    "uniqueValueProposition": {
+      "type": "string"
+    }
+  }
+}
