@@ -1,0 +1,140 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ideas",
+  "info": {
+    "singularName": "idea",
+    "pluralName": "ideas",
+    "displayName": "Idea"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "title": {
+      "type": "string"
+    },
+    "ideaDescription": {
+      "type": "text"
+    },
+    "coreConcepts": {
+      "type": "text"
+    },
+    "dataRequire": {
+      "type": "text"
+    },
+    "areaOfTechincalExploration": {
+      "type": "text"
+    },
+    "expectedOutcomue": {
+      "type": "text"
+    },
+    "businessArea": {
+      "type": "string"
+    },
+    "ideaStatus": {
+      "type": "string"
+    },
+    "priority": {
+      "type": "string"
+    },
+    "startTime": {
+      "type": "date"
+    },
+    "completeTime": {
+      "type": "date"
+    },
+    "budgetApproved": {
+      "type": "boolean"
+    },
+    "sponsorStatus": {
+      "type": "string"
+    },
+    "sponsorNames": {
+      "type": "string"
+    },
+    "oneSentenceSummary": {
+      "type": "text"
+    },
+    "problemStatement": {
+      "type": "text"
+    },
+    "serviceLine": {
+      "type": "string"
+    },
+    "targetAudience": {
+      "type": "string"
+    },
+    "clientList": {
+      "type": "text"
+    },
+    "solution": {
+      "type": "text"
+    },
+    "uniqueValueProposition": {
+      "type": "text"
+    },
+    "currentSolutions": {
+      "type": "text"
+    },
+    "clearMetric": {
+      "type": "text"
+    },
+    "sizeOfPrize": {
+      "type": "text"
+    },
+    "soldToClient": {
+      "type": "boolean"
+    },
+    "clientFee": {
+      "type": "text"
+    },
+    "developmentStage": {
+      "type": "string"
+    },
+    "fundingRequirements": {
+      "type": "text"
+    },
+    "competitorAnalysis": {
+      "type": "text"
+    },
+    "spokeToOthers": {
+      "type": "text"
+    },
+    "submittedToOtherGroups": {
+      "type": "boolean"
+    },
+    "supportingDocs": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "supportingUrls": {
+      "type": "json",
+      "required": false
+    },
+    "review_feedbacks": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::review-feedback.review-feedback",
+      "mappedBy": "idea"
+    },
+    "status_histories": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::status-history.status-history",
+      "mappedBy": "idea"
+    }
+  }
+}
